@@ -317,39 +317,12 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 ---
 
-## 👥 Authors & Contributors
-
-### 🏗️ Core Development Team
-
-<table>
-<tr>
-<td align="center">
-<a href="https://github.com/CosmicRick">
-<img src="https://github.com/CosmicRick.png" width="100px;" alt="CosmicRick"/><br/>
-<sub><b>CosmicRick</b></sub></a><br/>
-<sub>Full-Stack Developer</sub>
-</td>
-<td align="center">
-<a href="https://github.com/Sayandip6">
-<img src="https://github.com/Sayandip6.png" width="100px;" alt="Sayandip Naskar"/><br/>
-<sub><b>Sayandip Naskar</b></sub></a><br/>
-<sub>Full-Stack Developer</sub>
-</td>
-</tr>
-</table>
 
 ### 🤝 How to Become a Contributor
 
 We welcome contributions! Check out our [Contributing Guidelines](#contributing) above to get started.
 
 ---
-
-## 📞 Support & Contact
-
-- **📧 Email:** [supradiproy737@gmail.com](mailto:supradiproy737@gmail.com)
-- **🐛 Issues:** [GitHub Issues](https://github.com/CosmicRick/mern_stack_project/issues)
-- **💬 Discussions:** [GitHub Discussions](https://github.com/CosmicRick/mern_stack_project/discussions)
-- **📱 Social:** Follow us for updates and announcements
 
 ---
 
